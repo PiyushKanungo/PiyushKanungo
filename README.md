@@ -1,32 +1,25 @@
-[![MasterHead](https://nielseniq.com/wp-content/uploads/sites/4/2021/02/data-science-icon-animation-banner-clockwise-4.gif)](https://rishavchanda.io)
-<h1 align="center">Hi 👋, I'm Piyush Kanungo</h1>
-<h3 align="center">I am an aspiring data scientist with interest in exploring the potential peaks of data and machine learning.</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/c1dcb74cc1c1835b1d716f5051499a2814c683c806b15f04b0eba492863703e9/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+## Piyush Kanungo
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=piyushkanungo&label=Profile%20views&color=0e75b6&style=flat" alt="piyushkanungo" /> </p>
+Salesforce Certified B2C Commerce Developer at Capgemini in Noida, India. I build storefronts on Salesforce Commerce Cloud (SFRA, SCAPI/OCAPI, Service Framework), headless commerce in Next.js and TypeScript, and Salesforce apps with Apex, LWC and Agentforce.
 
-- 🌱 I’m currently learning **R, Data Science project pipelines**
+At work I'm a core developer on ETS's Praxis teacher-licensing storefront and its sister sites. I launched two of them, built checkout flows whose funnel fixes lifted conversion 10%, and have reviewed 550+ merge requests across 25+ monthly production releases.
 
-- 💬 Ask me about **Python, Machine Learning**
+### Projects
 
-- 📫 How to reach me **piyushkanungo34@gmail.com**
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**points-shop**](https://github.com/PiyushKanungo/points-shop) | A live shop paid for in points, built like a headless SFCC storefront. Append-only ledger, Apex REST API, an Agentforce concierge, 100 Apex tests at 95% coverage, CI on every push. [Live site](https://points-shop.vercel.app) | Next.js, TypeScript, Apex, LWC, Flows, Agentforce |
+| [**sfcc-sandbox-switcher**](https://github.com/PiyushKanungo/sfcc-sandbox-switcher) | VS Code extension that shows which SFCC sandbox `dw.json` points at and switches it safely, with passwords kept in the OS keychain. 360 tests. [Marketplace](https://marketplace.visualstudio.com/items?itemName=piyushkanungo.sfcc-sandbox-switcher) | TypeScript, VS Code API |
 
-- 📄 My resume [https://bit.ly/resume7678](https://bit.ly/resume7678)
+### Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/piyushkanungo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="piyushkanungo" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/bit_wise__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="bit_wise__" height="30" width="40" /></a>
-</p>
+- **Commerce:** Salesforce B2C Commerce (SFRA, SCAPI, OCAPI, ISML, Business Manager, Page Designer), Shopify Storefront API
+- **Salesforce Platform:** Apex, Apex REST, SOQL, Lightning Web Components, Flows, Agentforce
+- **Web:** TypeScript, JavaScript, Node.js, React, Next.js, GraphQL, Tailwind CSS
+- **Tooling:** Git, GitHub Actions, Jest, Salesforce Code Analyzer, Vercel
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### Elsewhere
 
-<p align="center">
-  <a href="https://github.com/PiyushKanungo"><span>
-    <img height="48%" src="https://github-readme-stats.vercel.app/api?username=PiyushKanungo&count_private=true&show_icons=true&theme=tokyonight&&include_all_commits=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=PiyushKanungo&hide=html,css,javascript,scss&layout=compact&langs_count=8&theme=tokyonight"/>
-    </span></a>
+[Portfolio](https://www.piyushkanungo.com) · [LinkedIn](https://www.linkedin.com/in/piyushkanungo) · [Trailblazer](https://www.salesforce.com/trailblazer/piyushkanungo)
 
-
- 
+Published: *A Feature Extraction based Improved Sentiment Analysis on Apache Spark for Real-time Twitter Data*, Scalable Computing: Practice and Experience, 24(4), 2023.
