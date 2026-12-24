@@ -8,7 +8,7 @@ At work I'm a core developer on ETS's Praxis teacher-licensing storefront and it
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**points-shop**](https://github.com/PiyushKanungo/points-shop) | A live shop paid for in points, built like a headless SFCC storefront. Append-only ledger, Apex REST API, an Agentforce concierge, 100 Apex tests at 95% coverage, CI on every push. [Live site](https://points-shop.vercel.app) | Next.js, TypeScript, Apex, LWC, Flows, Agentforce |
+| [**points-shop**](https://github.com/PiyushKanungo/points-shop) | A live shop paid for in points, built like a headless SFCC storefront. Append-only ledger, Apex REST API, an Agentforce concierge, 100 Apex tests at 95% coverage, CI on every push. [Live site](https://points.piyushkanungo.com) | Next.js, TypeScript, Apex, LWC, Flows, Agentforce |
 | [**sfcc-sandbox-switcher**](https://github.com/PiyushKanungo/sfcc-sandbox-switcher) | VS Code extension that shows which SFCC sandbox `dw.json` points at and switches it safely, with passwords kept in the OS keychain. 360 tests. [Marketplace](https://marketplace.visualstudio.com/items?itemName=piyushkanungo.sfcc-sandbox-switcher) | TypeScript, VS Code API |
 
 ### Stack
