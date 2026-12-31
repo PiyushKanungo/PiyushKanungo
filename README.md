@@ -1,25 +1,40 @@
-## Piyush Kanungo
+## Hi, I'm Piyush
 
-Salesforce Certified B2C Commerce Developer at Capgemini in Noida, India, and a Claude Certified Architect (Professional and Foundations) and Claude Certified Associate. I build storefronts on Salesforce Commerce Cloud (SFRA, SCAPI/OCAPI, Service Framework), headless commerce in Next.js and TypeScript, and Salesforce apps with Apex, LWC and Agentforce.
+I'm a Salesforce developer at Capgemini. I build storefronts on Salesforce B2C Commerce Cloud, Salesforce apps with Apex and Agentforce, and AI tooling that makes developers faster.
 
-At work I'm a core developer on ETS's Praxis teacher-licensing storefront and its sister sites. I launched two of them, built checkout flows whose funnel fixes lifted conversion 10%, and have reviewed 550+ merge requests across 25+ monthly production releases.
+Most of my work sits between a client's business and production code: I take a requirement, ship it in a monthly release, and stay on it through hypercare. Now I'm taking that same work into applied AI, building agents, MCP tools and Agentforce with the people who will use them.
+
+**Claude Certified Architect** (Anthropic) · **Salesforce Certified B2C Commerce Developer** · **Trailhead Ranger**
 
 ### Projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**points-shop**](https://github.com/PiyushKanungo/points-shop) | A live shop paid for in points, built like a headless SFCC storefront. Append-only ledger, Apex REST API, an Agentforce concierge, 100 Apex tests at 95% coverage, CI on every push. [Live site](https://points.piyushkanungo.com) | Next.js, TypeScript, Apex, LWC, Flows, Agentforce |
-| [**sfcc-sandbox-switcher**](https://github.com/PiyushKanungo/sfcc-sandbox-switcher) | VS Code extension that shows which SFCC sandbox `dw.json` points at and switches it safely, with passwords kept in the OS keychain. 360 tests. [Marketplace](https://marketplace.visualstudio.com/items?itemName=piyushkanungo.sfcc-sandbox-switcher) | TypeScript, VS Code API |
+| [**sfcc-sandbox-switcher**](https://github.com/PiyushKanungo/sfcc-sandbox-switcher) | VS Code extension for SFCC developers. It shows which sandbox `dw.json` points at, switches it safely, and keeps passwords in the OS keychain. v0.8.4, 490+ tests. [Marketplace](https://marketplace.visualstudio.com/items?itemName=piyushkanungo.sfcc-sandbox-switcher) | TypeScript, VS Code API |
+| [**points-shop**](https://github.com/PiyushKanungo/points-shop) | A live shop paid for in points, built like a headless SFCC storefront. It has an append-only ledger, an Apex REST API, an Agentforce concierge, 100 Apex tests at 95% coverage, and CI on every push. [Live site](https://points.piyushkanungo.com) | Next.js, TypeScript, Apex, LWC, Flows, Agentforce |
+| [**dsa-python**](https://github.com/PiyushKanungo/dsa-python) | Data structures and algorithms practice. Every solution has tests, complexity notes and CI. | Python, pytest |
+
+### At work
+
+- Core developer on ETS's Praxis teacher-licensing storefront and its sister sites. I launched two of them, built checkout flows whose funnel fixes lifted conversion 10%, and have reviewed 550+ merge requests across 25+ monthly production releases.
+- Built agentic workflows and MCP-based automations for pull request reviews and release tasks, and AI agents that read sandbox logs for the team.
+
+### Certifications
+
+- **Anthropic:** Claude Certified Architect (Professional and Foundations), Claude Certified Associate ([verify on Credly](https://www.credly.com/users/piyush-kanungo.c5b4dba6))
+- **Salesforce:** Certified B2C Commerce Developer; [Trailhead](https://www.salesforce.com/trailblazer/piyushkanungo) Ranger and Agentblazer Innovator 2026
+- **Superbadges:** Apex Web Services, Apex Callouts, Apex for Agentforce, Agentforce Service Agents, Prompt Builder Templates, Advanced Agentforce Flow Administration
 
 ### Stack
 
 - **Commerce:** Salesforce B2C Commerce (SFRA, SCAPI, OCAPI, ISML, Business Manager, Page Designer), Shopify Storefront API
-- **Salesforce Platform:** Apex, Apex REST, SOQL, Lightning Web Components, Flows, Agentforce
+- **Salesforce Platform:** Apex, Apex REST, SOQL, Lightning Web Components, Flows, Agentforce, Prompt Builder
+- **AI:** Claude Code, Model Context Protocol (MCP), Agentforce agents and actions
 - **Web:** TypeScript, JavaScript, Node.js, React, Next.js, GraphQL, Tailwind CSS
 - **Tooling:** Git, GitHub Actions, Jest, Salesforce Code Analyzer, Vercel
 
 ### Elsewhere
 
-[Portfolio](https://www.piyushkanungo.com) · [LinkedIn](https://www.linkedin.com/in/piyushkanungo) · [Trailblazer](https://www.salesforce.com/trailblazer/piyushkanungo) · [Credly](https://www.credly.com/users/piyush-kanungo.c5b4dba6)
+[piyushkanungo.com](https://www.piyushkanungo.com) · [LinkedIn](https://www.linkedin.com/in/piyushkanungo) · [Trailblazer](https://www.salesforce.com/trailblazer/piyushkanungo) · [Credly](https://www.credly.com/users/piyush-kanungo.c5b4dba6)
 
 Published: *A Feature Extraction based Improved Sentiment Analysis on Apache Spark for Real-time Twitter Data*, Scalable Computing: Practice and Experience, 24(4), 2023.
