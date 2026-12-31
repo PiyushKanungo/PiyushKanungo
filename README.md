@@ -1,6 +1,6 @@
 ## Piyush Kanungo
 
-Salesforce Certified B2C Commerce Developer at Capgemini in Noida, India. I build storefronts on Salesforce Commerce Cloud (SFRA, SCAPI/OCAPI, Service Framework), headless commerce in Next.js and TypeScript, and Salesforce apps with Apex, LWC and Agentforce.
+Salesforce Certified B2C Commerce Developer at Capgemini in Noida, India, and a Claude Certified Architect (Professional and Foundations) and Claude Certified Associate. I build storefronts on Salesforce Commerce Cloud (SFRA, SCAPI/OCAPI, Service Framework), headless commerce in Next.js and TypeScript, and Salesforce apps with Apex, LWC and Agentforce.
 
 At work I'm a core developer on ETS's Praxis teacher-licensing storefront and its sister sites. I launched two of them, built checkout flows whose funnel fixes lifted conversion 10%, and have reviewed 550+ merge requests across 25+ monthly production releases.
 
@@ -20,6 +20,6 @@ At work I'm a core developer on ETS's Praxis teacher-licensing storefront and it
 
 ### Elsewhere
 
-[Portfolio](https://www.piyushkanungo.com) · [LinkedIn](https://www.linkedin.com/in/piyushkanungo) · [Trailblazer](https://www.salesforce.com/trailblazer/piyushkanungo)
+[Portfolio](https://www.piyushkanungo.com) · [LinkedIn](https://www.linkedin.com/in/piyushkanungo) · [Trailblazer](https://www.salesforce.com/trailblazer/piyushkanungo) · [Credly](https://www.credly.com/users/piyush-kanungo.c5b4dba6)
 
 Published: *A Feature Extraction based Improved Sentiment Analysis on Apache Spark for Real-time Twitter Data*, Scalable Computing: Practice and Experience, 24(4), 2023.
