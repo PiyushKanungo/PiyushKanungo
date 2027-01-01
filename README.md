@@ -1,3 +1,5 @@
+[![A pixel-art home lab: the server rack shows my last 12 weeks of contributions, the monitor shows my latest commits, and a cat sleeps on the chair](https://raw.githubusercontent.com/PiyushKanungo/pixel-lab/output/room.svg)](https://github.com/PiyushKanungo/pixel-lab)
+
 ## Hi, I'm Piyush
 
 I'm a Salesforce developer at Capgemini. I build storefronts on Salesforce B2C Commerce Cloud, Salesforce apps with Apex and Agentforce, and AI tooling that makes developers faster.
