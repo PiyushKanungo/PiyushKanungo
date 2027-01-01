@@ -2,9 +2,9 @@
 
 ## Hi, I'm Piyush
 
-I'm a Salesforce developer at Capgemini. I build storefronts on Salesforce B2C Commerce Cloud, Salesforce apps with Apex and Agentforce, and AI tooling that makes developers faster.
+I'm a software engineer at Capgemini. I build production commerce on Salesforce B2C Commerce Cloud and Next.js, and the AI tooling around it: agentic workflows, MCP tools and agents that do real work for the team.
 
-Most of my work sits between a client's business and production code: I take a requirement, ship it in a monthly release, and stay on it through hypercare. Now I'm taking that same work into applied AI, building agents, MCP tools and Agentforce with the people who will use them.
+I like software that is tested and boring to run. Everything below ships with tests and CI, and I'm spending this year going further down the stack: Linux, networking and the infrastructure AI runs on.
 
 **Claude Certified Architect** (Anthropic) · **Salesforce Certified B2C Commerce Developer** · **Trailhead Ranger**
 
