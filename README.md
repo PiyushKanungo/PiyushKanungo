@@ -10,7 +10,7 @@ Most of my work sits between a client's business and production code: I take a r
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**sfcc-sandbox-switcher**](https://github.com/PiyushKanungo/sfcc-sandbox-switcher) | VS Code extension for SFCC developers. It shows which sandbox `dw.json` points at, switches it safely, and keeps passwords in the OS keychain. v0.8.4, 490+ tests. [Marketplace](https://marketplace.visualstudio.com/items?itemName=piyushkanungo.sfcc-sandbox-switcher) | TypeScript, VS Code API |
+| [**sfcc-sandbox-switcher**](https://github.com/PiyushKanungo/sfcc-sandbox-switcher) | VS Code extension for SFCC developers. It shows which sandbox `dw.json` points at, switches it safely, and keeps passwords in the OS keychain. v1.0.1, 730+ tests. [Marketplace](https://marketplace.visualstudio.com/items?itemName=piyushkanungo.sfcc-sandbox-switcher) | TypeScript, VS Code API |
 | [**points-shop**](https://github.com/PiyushKanungo/points-shop) | A live shop paid for in points, built like a headless SFCC storefront. It has an append-only ledger, an Apex REST API, an Agentforce concierge, 100 Apex tests at 95% coverage, and CI on every push. [Live site](https://points.piyushkanungo.com) | Next.js, TypeScript, Apex, LWC, Flows, Agentforce |
 | [**dsa-python**](https://github.com/PiyushKanungo/dsa-python) | Data structures and algorithms practice. Every solution has tests, complexity notes and CI. | Python, pytest |
 
